@@ -1,0 +1,13 @@
+{
+  "name": "column-collapse",
+  "frames": 48,
+  "substeps": 20,
+  "solver_iterations": 30,
+  "target": {"size": [0.4, 0.4, 2.0], "count": 70, "pattern": "uniform", "impact": [0.0, 0.0, -0.8], "seed": 3},
+  "material": {"density": 1900, "friction": 0.8, "restitution": 0.02,
+               "exterior": [0.42, 0.16, 0.09], "interior": [0.30, 0.13, 0.08], "roughness": 0.9},
+  "bonds": {"mode": "impulse", "strength": 120, "jitter": 0.4, "weak_radius": 0.6, "weak_factor": 0.2,
+            "anchor": "bottom", "anchor_scale": 2},
+  "trigger": {"mode": "release", "frame": 8},
+  "camera": {"location": [4.6, -5.6, 2.3], "target": [0, 0, 0.95], "lens": 52}
+}

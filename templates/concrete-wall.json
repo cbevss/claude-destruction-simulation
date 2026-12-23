@@ -1,0 +1,13 @@
+{
+  "name": "concrete-wall",
+  "frames": 48,
+  "substeps": 20,
+  "solver_iterations": 30,
+  "target": {"size": [2.0, 0.2, 1.4], "count": 110, "pattern": "impact", "impact": [0.15, -0.1, 0.1], "seed": 7},
+  "material": {"density": 2400, "friction": 0.75, "restitution": 0.03,
+               "exterior": [0.40, 0.385, 0.36], "interior": [0.22, 0.19, 0.16], "roughness": 0.85},
+  "bonds": {"mode": "impulse", "strength": 300, "jitter": 0.35, "weak_radius": 0.55, "weak_factor": 0.25,
+            "anchor": "bottom", "anchor_scale": 4},
+  "trigger": {"mode": "projectile", "frame": 12, "speed": 14, "radius": 0.2, "mass": 90, "direction": [0, 1, 0]},
+  "camera": {"location": [3.0, -3.4, 1.6], "target": [0.1, 0.1, 0.65], "lens": 45}
+}

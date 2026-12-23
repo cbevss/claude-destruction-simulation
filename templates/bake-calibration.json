@@ -1,0 +1,33 @@
+{
+  "_note": "Bakes of templates/concrete-wall.json at four fragment counts. Blender 5.3.1, four threads, below-normal priority, Windows 11 desktop shared with other work. Measure your own for planning.",
+  "samples": [
+    {
+      "fragments": 100,
+      "bonds": 398,
+      "frames": 48,
+      "substeps": 20,
+      "seconds": 0.45
+    },
+    {
+      "fragments": 250,
+      "bonds": 1067,
+      "frames": 48,
+      "substeps": 20,
+      "seconds": 1.54
+    },
+    {
+      "fragments": 500,
+      "bonds": 2154,
+      "frames": 48,
+      "substeps": 20,
+      "seconds": 5.03
+    },
+    {
+      "fragments": 1000,
+      "bonds": 4261,
+      "frames": 48,
+      "substeps": 20,
+      "seconds": 16.43
+    }
+  ]
+}

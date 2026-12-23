@@ -1,0 +1,15 @@
+{
+  "name": "ceramic-vase",
+  "frames": 60,
+  "substeps": 25,
+  "solver_iterations": 30,
+  "time_scale": [[1, 0.2], [44, 0.2], [52, 1.0]],
+  "target": {"mesh": "vase", "count": 90, "impact": [0.0, -0.25, -0.05], "seed": 5, "focus": 0.6, "seeding": "surface"},
+  "material": {"density": 2300, "friction": 0.6, "restitution": 0.08,
+               "exterior": [0.045, 0.11, 0.17], "interior": [0.62, 0.56, 0.47], "roughness": 0.22},
+  "bonds": {"mode": "impulse", "strength": 30, "jitter": 0.35, "weak_radius": 0.3, "weak_factor": 0.2,
+            "anchor": "none", "min_area": 0.00002},
+  "trigger": {"mode": "projectile", "frame": 12, "speed": 12, "radius": 0.05, "mass": 2.5, "direction": [0.12, 1, 0]},
+  "debris": {"chips_per_break": 1, "max_chips": 160, "size": 0.006, "speed": 0.9, "drag": 1.5, "dust_puffs": 2},
+  "camera": {"location": [1.25, -1.75, 0.85], "target": [0.02, 0.0, 0.32], "lens": 55}
+}

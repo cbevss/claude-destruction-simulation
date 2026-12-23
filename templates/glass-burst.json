@@ -1,0 +1,16 @@
+{
+  "name": "glass-burst",
+  "frames": 48,
+  "substeps": 20,
+  "solver_iterations": 20,
+  "time_scale": [[1, 0.25]],
+  "target": {"size": [1.2, 0.03, 0.9], "count": 100, "pattern": "radial", "impact": [0.1, 0.0, 0.05], "seed": 11,
+             "focus": 0.75, "falloff": 1.8, "base_height": 0.1},
+  "material": {"density": 2500, "friction": 0.45, "restitution": 0.05,
+               "exterior": [0.55, 0.78, 0.82], "interior": [0.72, 0.92, 0.95], "roughness": 0.12, "transmission": 0.7},
+  "bonds": {"mode": "impulse", "strength": 80, "jitter": 0.3, "weak_radius": 0.35, "weak_factor": 0.3,
+            "anchor": "frame", "anchor_scale": 5},
+  "trigger": {"mode": "burst", "frame": 10, "speed": 7, "burst_radius": 0.45, "direction": [0, -0.9, 0]},
+  "debris": {"chips_per_break": 1, "max_chips": 180, "size": 0.008, "speed": 1.4, "drag": 0.8, "dust_puffs": 0},
+  "camera": {"location": [1.55, -2.25, 0.95], "target": [0.05, -0.2, 0.5], "lens": 50}
+}

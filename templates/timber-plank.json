@@ -1,0 +1,16 @@
+{
+  "name": "timber-plank",
+  "fps": 25,
+  "frames": 50,
+  "substeps": 25,
+  "solver_iterations": 30,
+  "target": {"size": [1.2, 0.25, 0.04], "count": 70, "pattern": "grain", "stretch": [6, 1, 1],
+             "impact": [0.0, 0.0, 0.02], "seed": 4, "base_height": 0.8},
+  "material": {"density": 500, "friction": 0.6, "restitution": 0.05,
+               "exterior": [0.32, 0.17, 0.07], "interior": [0.62, 0.42, 0.22], "roughness": 0.7},
+  "bonds": {"mode": "impulse", "strength": 100, "jitter": 0.4, "weak_radius": 0.3, "weak_factor": 0.2,
+            "anchor": "sides", "anchor_scale": 6},
+  "trigger": {"mode": "projectile", "frame": 20, "speed": 6, "radius": 0.08, "mass": 15, "direction": [0, 0, -1]},
+  "debris": {"chips_per_break": 1, "max_chips": 120, "size": 0.006, "speed": 1.2, "drag": 1.5, "dust_puffs": 0},
+  "camera": {"location": [1.3, -2.0, 1.25], "target": [0, 0, 0.6], "lens": 45}
+}
